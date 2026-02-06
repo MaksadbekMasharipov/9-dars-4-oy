@@ -1,0 +1,17 @@
+<%- include("partials/header") %>
+
+<h1>🍔 Our Menu</h1>
+
+<div class="menu">
+  <% foods.forEach(food => { %>
+    <div class="card">
+      <h3><%= food.name %></h3>
+      <p>Price: <%= food.price %> so'm</p>
+      <button onclick="alert('Buyurtma qabul qilindi!')">
+        Order
+      </button>
+    </div>
+  <% }) %>
+</div>
+
+<%- include("partials/footer") %>
